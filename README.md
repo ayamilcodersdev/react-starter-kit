@@ -50,6 +50,14 @@ Composer, PHP matching `composer.json`, and a Node.js release supported by Vite.
 
 Work from Laravel routes to the Inertia page or component; the frontend lives under `resources/`. Keep application behavior under `app/` and add regression coverage under `tests/`.
 
+```mermaid
+flowchart LR
+    B[Browser] --> R[Laravel route]
+    R --> P[Inertia page response]
+    P --> V[React view in browser]
+    A[Vite asset build] --> V
+```
+
 ## Troubleshooting
 
 <details>
