@@ -20,6 +20,30 @@ composer dev
 - `composer test`: PHP lint, static analysis, and tests.
 - `composer ci:check`: frontend checks plus the PHP test command.
 
+## Prerequisites
+
+Composer, PHP matching `composer.json`, and a Node.js release supported by Vite. Set aside a local-only database.
+
+## Step-by-step walkthrough
+
+1. Clone and enter the repository.
+2. Create `.env` from `.env.example` and point the database settings at a fresh local database.
+3. Run `composer setup` to install the starter kit and build assets.
+4. Run `composer dev` and open the printed local address.
+5. Use `npm run types:check` for frontend type checking and `composer ci:check` for the full configured checks.
+
+## How the files fit together
+
+Work from Laravel routes to the Inertia page or component; the frontend lives under `resources/`. Keep application behavior under `app/` and add regression coverage under `tests/`.
+
+## Troubleshooting
+
+For a blank page, check both the Artisan and Vite terminal output. For platform errors, verify PHP, extensions, Node.js, and Composer against the manifests.
+
+## Scope and limitations
+
+Upstream starter-kit docs remain below for framework-level guidance.
+
 ## Upstream starter kit
 
 ## Introduction
