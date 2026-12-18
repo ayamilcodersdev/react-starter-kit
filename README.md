@@ -40,6 +40,14 @@ Composer, PHP matching `composer.json`, and a Node.js release supported by Vite.
 
 ## How the files fit together
 
+| Path | Role |
+| --- | --- |
+| [`routes/`](routes/) | Request routing |
+| [`app/`](app/) | Server-side application code |
+| [`resources/`](resources/) | React and TypeScript frontend |
+| [`database/`](database/) | Local database setup and test fixtures |
+| [`tests/`](tests/) | Automated coverage |
+
 Work from Laravel routes to the Inertia page or component; the frontend lives under `resources/`. Keep application behavior under `app/` and add regression coverage under `tests/`.
 
 ## Troubleshooting
