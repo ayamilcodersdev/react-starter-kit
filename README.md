@@ -1,5 +1,27 @@
 # Laravel + React Starter Kit
 
+A starter project for building React interfaces backed by Laravel routes and controllers, using Inertia and TypeScript.
+
+## Start locally
+
+Use PHP 8.3 or newer, Composer, and a Node.js version supported by Vite 8. Use a fresh local database only. Check `DB_*` in your local `.env` before running setup, because it runs migrations.
+
+```sh
+composer setup
+composer dev
+```
+
+## Project layout and checks
+
+- `app/`: Laravel application code.
+- `resources/`: frontend source.
+- `database/`: migrations, factories, and seeders.
+- `tests/`: automated PHP tests.
+- `composer test`: PHP lint, static analysis, and tests.
+- `composer ci:check`: frontend checks plus the PHP test command.
+
+## Upstream starter kit
+
 ## Introduction
 
 Our React starter kit provides a robust, modern starting point for building Laravel applications with a React frontend using [Inertia](https://inertiajs.com).
