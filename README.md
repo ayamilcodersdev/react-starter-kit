@@ -1,5 +1,11 @@
 # Laravel + React Starter Kit
 
+![Stack](https://img.shields.io/badge/Stack-PHP%20%2F%20React-0552df?style=flat-square) ![Project type](https://img.shields.io/badge/Project%20type-Starter%20kit-0f3cb0?style=flat-square)
+
+[Prerequisites](#prerequisites) · [Walkthrough](#step-by-step-walkthrough) · [File flow](#how-the-files-fit-together) · [Troubleshooting](#troubleshooting)
+
+---
+
 A starter project for building React interfaces backed by Laravel routes and controllers, using Inertia and TypeScript.
 
 ## Start locally
@@ -38,11 +44,17 @@ Work from Laravel routes to the Inertia page or component; the frontend lives un
 
 ## Troubleshooting
 
+<details>
+<summary>Common preview and setup issues</summary>
+
 For a blank page, check both the Artisan and Vite terminal output. For platform errors, verify PHP, extensions, Node.js, and Composer against the manifests.
+
+</details>
 
 ## Scope and limitations
 
-Upstream starter-kit docs remain below for framework-level guidance.
+> [!NOTE]
+> Upstream starter-kit docs remain below for framework-level guidance.
 
 ## Upstream starter kit
 
